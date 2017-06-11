@@ -294,9 +294,6 @@
 #### operL1 ####
 ![Level-1 Operator](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/operL1.png)
 
-#### identityOp ####
-![Identity Operator](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/identityOp.png)
-
 #### simpleExpression ####
 ![Simple Expression](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/simpleExpression.png)
 
