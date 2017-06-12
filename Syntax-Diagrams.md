@@ -282,8 +282,8 @@
 #### designatorTail ####
 ![Designator Tail](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/designatorTail.png)
 
-#### exprListOrSlice ####
-![Expression List Or Slice](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/exprListOrSlice.png)
+#### exprOrSlice ####
+![Expression List Or Slice](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/exprOrSlice.png)
 
 #### expressionList ####
 ![Expression List](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/expressionList.png)
