@@ -340,12 +340,15 @@
 
 #### StdIdent ####
 ![Standard Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StdIdent.png)
+<br>&nbsp;<sup>**&bigtriangleup; Standard identifier syntax for Modula-2, default**</sup>
 
 #### LetterOrDigit ####
 ![Letter Or Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/LetterOrDigit.png)
 
 #### ForeignIdent ####
 ![Foreign Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdent.png)
+<br>&nbsp;<sup>**&bigtriangleup; Additional identifier syntax for interfacing to foreign APIs,
+enabled by FFI pragma or compiler switch**</sup>
 
 #### ForeignIdentTail ####
 ![Foreign Identifier Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdentTail.png)
