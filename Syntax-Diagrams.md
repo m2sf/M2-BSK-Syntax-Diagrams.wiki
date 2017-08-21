@@ -190,27 +190,6 @@
 #### emptyStatement ####
 ![Empty Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/emptyStatement.png)
 
-#### toDoList ####
-![TO DO List](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/toDoList.png)
-
-#### trackingRef ####
-![Tracking Reference](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/trackingRef.png)
-
-#### issueId ####
-![Issue ID](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/issueId.png)
-
-#### wholeNumber ####
-![Whole Number](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/wholeNumber.png)
-
-#### taskToDo ####
-![Task To Do](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/taskToDo.png)
-
-#### description ####
-![Description](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/description.png)
-
-#### weight, estimatedHours ####
-![Weight/Estimated Hours](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/estimatedHours.png)
-
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/memMgtOperation.png)
 
@@ -232,11 +211,11 @@
 #### readStatement ####
 ![READ Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/readStatement.png)
 
-#### chan ####
-![Channel](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/chan.png)
-
 #### writeStatement ####
 ![WRITE Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/writeStatement.png)
+
+#### chan ####
+![Channel](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/chan.png)
 
 #### outputArgs ####
 ![Output Arguments](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/outputArgs.png)
@@ -363,6 +342,29 @@
 
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/runtimeExpression.png)
+
+### To Do Lists ###
+
+#### toDoList ####
+![TO DO List](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/toDoList.png)
+
+#### trackingRef ####
+![Tracking Reference](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/trackingRef.png)
+
+#### issueId ####
+![Issue ID](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/issueId.png)
+
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/wholeNumber.png)
+
+#### taskToDo ####
+![Task To Do](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/taskToDo.png)
+
+#### description ####
+![Description](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/description.png)
+
+#### weight, estimatedHours ####
+![Weight/Estimated Hours](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/estimatedHours.png)
 
 ## Terminals ##
 
