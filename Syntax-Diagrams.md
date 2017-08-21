@@ -235,6 +235,18 @@
 #### writeStatement ####
 ![WRITE Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/writeStatement.png)
 
+#### outputArgs ####
+![Output Arguments](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/outputArgs.png)
+
+#### formattedArgs ####
+![Formatted Arguments](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formattedArgs.png)
+
+#### fmtStr ####
+![Format String](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/fmtStr.png)
+
+#### unformattedArgs ####
+![Unformatted Arguments](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/unformattedArgs.png)
+
 #### ifStatement ####
 ![IF Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/ifStatement.png)
 
