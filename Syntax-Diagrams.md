@@ -259,8 +259,8 @@
 #### forLoopVariants ####
 ![FOR Loop Variants](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/forLoopVariants.png)
 
-#### accessor, value ####
-![Accessor](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/accessor.png)
+#### index, value ####
+![Index Or Value](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/indexOrSoleValue.png)
 
 #### ascOrDesc ####
 ![Ascender Or Descender](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/ascOrDesc.png)
