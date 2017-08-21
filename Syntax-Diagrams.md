@@ -232,6 +232,9 @@
 #### readStatement ####
 ![READ Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/readStatement.png)
 
+#### chan ####
+![Channel](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/chan.png)
+
 #### writeStatement ####
 ![WRITE Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/writeStatement.png)
 
