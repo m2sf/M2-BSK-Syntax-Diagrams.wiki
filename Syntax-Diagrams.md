@@ -109,11 +109,14 @@
 #### returnedType ####
 ![Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/returnedType.png)
 
+#### simpleFormalType ####
+![Simple Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/simpleFormalType.png)
+
 #### castingFormalType ####
 ![Casting Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/castingFormalType.png)
 
-#### simpleVariadicFormalType ####
-![Simple Variadic Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/simpleVariadicFormalType.png)
+#### variadicFormalType ####
+![Variadic Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/variadicFormalType.png)
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/procedureHeader.png)
