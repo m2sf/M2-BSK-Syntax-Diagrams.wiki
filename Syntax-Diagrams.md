@@ -103,20 +103,14 @@
 #### formalType ####
 ![Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formalType.png)
 
-#### returnedType ####
-![Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/returnedType.png)
-
 #### nonAttrFormalType ####
 ![Non-Attributed Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/nonAttrFormalType.png)
 
+#### returnedType ####
+![Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/returnedType.png)
+
 #### castingFormalType ####
 ![Casting Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/castingFormalType.png)
-
-#### addressTypeIdent ####
-![Address Type Identifier](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/addressTypeIdent.png)
-
-#### attributedFormalType ####
-![Attributed Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/attributedFormalType.png)
 
 #### simpleVariadicFormalType ####
 ![Simple Variadic Formal Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/simpleVariadicFormalType.png)
@@ -130,8 +124,6 @@
 #### formalParams ####
 ![Formal Parameters](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formalParams.png)
 
-#### attributedFormalParams ####
-![Attributed Formal Parameters](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/attributedFormalParams.png)
 
 ### Implementation and Program Module Syntax ###
 
@@ -227,6 +219,15 @@
 
 #### returnStatement ####
 ![Return Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/returnStatement.png)
+
+#### copyStatement ####
+![COPY Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/copyStatement.png)
+
+#### readStatement ####
+![READ Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/readStatement.png)
+
+#### writeStatement ####
+![WRITE Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/writeStatement.png)
 
 #### ifStatement ####
 ![IF Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/ifStatement.png)
