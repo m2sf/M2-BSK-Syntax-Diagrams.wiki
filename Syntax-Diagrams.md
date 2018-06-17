@@ -163,8 +163,11 @@
 #### typeDeclaration ####
 ![Type Declaration](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/typeDeclaration.png)
 
-#### indeterminateType ####
-![Indeterminate Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/indeterminateType.png)
+#### pointerOrIndeterminateType ####
+![Indeterminate Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/pointerOrIndeterminateType.png)
+
+#### indeterminateTarget ####
+![Indeterminate Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/indeterminateTarget.png)
 
 #### indeterminateField ####
 ![Indeterminate Field](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/indeterminateField.png)
