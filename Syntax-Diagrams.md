@@ -40,9 +40,6 @@
 #### typeDefinition ####
 ![Type Definition](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/typeDefinition.png)
 
-#### type ####
-![Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/type.png)
-
 #### aliasType ####
 ![Alias Type](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/aliasType.png)
 
