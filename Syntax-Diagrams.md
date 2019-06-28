@@ -118,6 +118,12 @@
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/procedureHeader.png)
 
+#### entityToBindTo ####
+![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/entityToBindTo.png)
+
+#### formattedWriteFlag ####
+![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formattedWriteFlag.png)
+
 #### procedureSignature ####
 ![Procedure Signature](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/procedureSignature.png)
 
@@ -186,9 +192,6 @@
 
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/memMgtOperation.png)
-
-#### initSize ####
-![Initialisation Size](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/initSize.png)
 
 #### updateOrProcCall ####
 ![Update Or Procedure Call](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/updateOrProcCall.png)
