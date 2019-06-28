@@ -119,10 +119,10 @@
 ![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/procedureHeader.png)
 
 #### entityToBindTo ####
-![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/entityToBindTo.png)
+![Entity To Bind To](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/entityToBindTo.png)
 
 #### formattedWriteFlag ####
-![Procedure Header](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formattedWriteFlag.png)
+![Formatted Write Flag](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/formattedWriteFlag.png)
 
 #### procedureSignature ####
 ![Procedure Signature](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/procedureSignature.png)
@@ -133,14 +133,20 @@
 
 ### Implementation and Program Module Syntax ###
 
-#### implOrPrgmModule ####
-![Implementation Module](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
+#### programModule ####
+![Program Module](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/programModule.png)
 
 #### privateImport ####
 ![Private Import](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/privateImport.png)
 
 #### block ####
 ![Block](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/block.png)
+
+#### implementationModule ####
+![Implementation Module](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/implementationModule.png)
+
+#### possiblyEmptyBlock ####
+![Possibly Empty Block](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/possiblyEmptyBlock.png)
 
 #### declaration ####
 ![Declaration](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/declaration.png)
