@@ -193,9 +193,6 @@
 #### statement ####
 ![Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/statement.png)
 
-#### emptyStatement ####
-![Empty Statement](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/emptyStatement.png)
-
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-bsk-syntax-diagrams/blob/master/png/memMgtOperation.png)
 
