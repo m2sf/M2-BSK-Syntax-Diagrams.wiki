@@ -469,7 +469,7 @@ enabled by FFI pragma or compiler switch**</sup>
 ![End Of Line Marker](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/EndOfLine.png)
 
 ### Debugging Aid ###
-*Not part of the language specification*
+*Not strictly part of the language, should be implemented nevertheless*
 
 #### DisabledCodeSection ####
 ![Disabled Code Section](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DisabledCodeSection.png)
